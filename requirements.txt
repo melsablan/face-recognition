@@ -1,0 +1,25 @@
+# FRAMES Attendance System - Backend Dependencies (Raspberry Pi Optimized)
+# Stack: FastAPI + TensorFlow Lite + MediaPipe + OpenCV + PostgreSQL
+# Optimized for Raspberry Pi with INT8 quantized models
+
+# Core ML Dependencies
+tensorflow-lite-runtime>=2.13.0  # TFLite runtime (lightweight for RPi)
+numpy<1.24  # Compatible with TFLite runtime
+
+# Computer Vision
+opencv-python-headless>=4.8.0  # For video/image processing
+mediapipe>=0.10.0  # Hand gesture detection
+
+# Database
+psycopg2-binary>=2.9.9  # PostgreSQL adapter
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Data Validation
+pydantic==2.5.3
+
+# Utilities
+python-dotenv==1.0.0
